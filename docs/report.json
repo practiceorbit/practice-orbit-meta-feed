@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-16T06:11:28Z",
- "fetched": 364,
- "included": 160,
+ "built_at": "2026-12-16T21:27:28Z",
+ "fetched": 369,
+ "included": 164,
  "excluded": {
   "no_asking_price": [
    "P-E84RM8",
@@ -17,6 +17,7 @@
    "P-Y6R2JA",
    "P-X3QWFT",
    "P-N5KA97",
+   "P-GXWV1PLVPE17",
    "P-VN3N3S",
    "P-NEQF43",
    "P-289QYD",
@@ -54,7 +55,6 @@
    "P-8SKGNK",
    "P-M9WGK9",
    "P-94WA7N",
-   "P-AY7YDQ",
    "P-WMXCE7",
    "P-9AFYN3",
    "P-K8DJ5K",
@@ -199,6 +199,7 @@
    "P-RGXRP7",
    "P-CGC3WZ",
    "P-KZF4DX",
+   "P-AY7YDQ",
    "P-3PK23E",
    "P-GWTQSE",
    "P-Q2GKFS",
@@ -220,12 +221,13 @@
  ],
  "by_state": {
   "CA": 107,
-  "AZ": 23,
+  "AZ": 24,
   "NV": 15,
-  "NY": 3,
+  "NY": 4,
   "CO": 3,
   "OR": 3,
   "MD": 2,
+  "NJ": 2,
   "WA": 2,
   "GA": 1,
   "TX": 1
@@ -233,6 +235,6 @@
  "excluded_counts": {
   "no_asking_price": 135,
   "sold": 44,
-  "under_contract": 25
+  "under_contract": 26
  }
 }
