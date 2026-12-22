@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-21T21:21:51Z",
- "fetched": 379,
+ "built_at": "2026-12-22T19:44:03Z",
+ "fetched": 381,
  "included": 172,
  "excluded": {
   "under_contract": [
@@ -45,6 +45,7 @@
    "P-F7FZTS",
    "P-MSVWC6",
    "P-JZSCCT",
+   "P-W9GD5D",
    "P-XP94DF",
    "P-8Q6T78",
    "P-TGSWJV",
@@ -189,6 +190,7 @@
    "P-Z83TTY",
    "P-RMPDN5",
    "P-5RKP4N",
+   "P-F4R85Q6KBBT0",
    "P-289QYD",
    "P-MGZ6BB",
    "P-YQMYA8",
@@ -238,7 +240,7 @@
  },
  "excluded_counts": {
   "under_contract": 26,
-  "sold": 46,
-  "no_asking_price": 135
+  "sold": 47,
+  "no_asking_price": 136
  }
 }
