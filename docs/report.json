@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-28T23:05:38Z",
- "fetched": 387,
- "included": 178,
+ "built_at": "2026-12-29T20:32:19Z",
+ "fetched": 389,
+ "included": 176,
  "excluded": {
   "no_asking_price": [
    "P-E84RM8",
@@ -56,6 +56,7 @@
    "P-8SKGNK",
    "P-M9WGK9",
    "P-94WA7N",
+   "P-JT9HZG",
    "P-WMXCE7",
    "P-9AFYN3",
    "P-K8DJ5K",
@@ -113,7 +114,6 @@
    "P-B8PQ6J",
    "P-E5S2RR",
    "P-GCH8QD",
-   "P-HVZJA8",
    "P-MVXJA9",
    "P-MVZ38T",
    "P-P7BSXZ",
@@ -198,22 +198,26 @@
    "P-53X7ZY",
    "P-KRXK72",
    "P-MWKP35",
+   "P-PK58M3",
    "P-53XERA",
    "P-E9YW9X",
    "P-RGXRP7",
-   "P-CGC3WZ",
+   "P-ZCKGAZ",
+   "P-54CR9E",
    "P-KZF4DX",
    "P-AY7YDQ",
+   "P-45RQYD",
    "P-3PK23E",
-   "P-GWTQSE",
+   "P-4X5TBH",
    "P-Q2GKFS",
-   "P-QNMN2X",
    "P-G4EKZ5",
    "P-NNPMP6",
    "P-P4SE6M",
    "P-QZ49S3",
    "P-7V75CZ",
-   "P-6M9BX9",
+   "P-7S9773",
+   "P-HVZJA8",
+   "P-X6C3W8",
    "P-5BMMM2",
    "P-G2Z4V7",
    "P-JX24DR"
@@ -222,14 +226,15 @@
  "notes": [
   "P-X3YEPK: collections 12,056,692 hidden (over limit)",
   "P-X3YEPK: operatories 38 hidden (over limit)",
-  "P-GXWV1PH0011S: no background image for RI; used plain branded card"
+  "P-GXWV1PH0011S: no background image for RI; used plain branded card",
+  "P-CGC3WZ: no background image for UT; used plain branded card"
  ],
  "by_state": {
   "CA": 107,
-  "AZ": 25,
-  "NV": 15,
+  "AZ": 22,
+  "NV": 17,
   "NY": 8,
-  "NJ": 7,
+  "NJ": 6,
   "CO": 3,
   "OR": 3,
   "MD": 2,
@@ -238,11 +243,11 @@
   "CT": 1,
   "RI": 1,
   "GA": 1,
-  "TX": 1
+  "UT": 1
  },
  "excluded_counts": {
   "no_asking_price": 135,
   "sold": 48,
-  "under_contract": 26
+  "under_contract": 30
  }
 }
